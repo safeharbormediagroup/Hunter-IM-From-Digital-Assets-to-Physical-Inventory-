@@ -267,10 +267,11 @@ Phase 3: implement read-only adapters and calculation rules.
 
 Phase 4: validate against a historical period and staff-reviewed exceptions.
 
-Phase 5: evaluate time saved, discrepancies found and recurring service value. A six-week pilot is an illustrative planning assumption, not a delivery commitment.
+Phase 5: evaluate time saved, discrepancies found and recurring service value.
 
-Potential introductory service: $200 per month for up to 40 agreed automated monitoring hours at $5/hour, only after validation and subject to actual requirements. Custom development is separate. Couristan may require a different service scope and price. Customer data and funds must remain isolated from Hunter trading research.
-7. Employer discovery questionnaire
+A six-week pilot is an illustrative planning assumption, not a delivery commitment.
+
+
 Questions 1–13 • Designed for inventory, warehouse, purchasing, IT and accounting personnel.
 
 1. Which ERP, warehouse management and accounting applications are currently in use?
@@ -344,3 +345,7 @@ References and provenance
 [5] Couristan. Couristan Honors 95 Years in Business as Family Ownership (February 16, 2021). https://www.couristan.com/couristan-honors-95-years-in-business-as-family-ownership/ (accessed November 29, 2026).
 Research integrity declaration
 No new live transactions, code changes, warehouse testing or customer commitments are claimed. The original source archives were not opened or rerun for this paper. All physical inventory examples and commercial terms are hypothetical. Existing company software and actual internal requirements remain unverified. This independent proposal is not an audited or peer-reviewed study.
+
+honestly all of this is boring I know 
+
+thanks 
