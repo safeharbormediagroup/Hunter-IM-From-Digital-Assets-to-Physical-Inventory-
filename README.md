@@ -322,9 +322,9 @@ The original research established that financial results must account for quanti
 
 The research question is not whether a rug distributor needs another calculator. It is whether Hunter can identify a specific gap in existing processes and make inventory information easier to reconcile, explain and use. The proposed consultation and paper prototype provide a low-risk way to investigate that question.
 References and provenance
-[1] Hairston, K. L. K. (2026, November 27). Hunter III: The Birth of a Coordinated Intelligence. Internal research paper; sections 3–14, 17–20. User-supplied checkpoint record, including historical and simulated experiments.
+[1] H, K. L. K. (2026, November 27). Hunter III: The Birth of a Coordinated Intelligence. Internal research paper; sections 3–14, 17–20. User-supplied checkpoint record, including historical and simulated experiments.
 
-[2] Hairston, K. L. K. (2026). Hunter AC: From Coordinated Intelligence to Financial Control. Research Paper II. Prior proposed trucking case study; no production accounting validation.
+[2] H, K. L. K. (2026). Hunter AC: From Coordinated Intelligence to Financial Control. Research Paper II. Prior proposed trucking case study; no production accounting validation.
 
 [3] Couristan. Company Profile. https://www.couristan.com/company/ (accessed November 29, 2026).
 
