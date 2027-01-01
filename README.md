@@ -1,5 +1,5 @@
 Hunter IM — From Digital Assets to Physical Inventory
-Company-specific concept study: Couristan, Inc.
+Company-specific concept study:  c..r..tan inc
 
 29 November 2026
 Abstract
