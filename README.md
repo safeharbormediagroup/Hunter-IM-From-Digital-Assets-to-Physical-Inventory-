@@ -13,6 +13,8 @@ Couri inc  is  a prospective case-study organization; no company records or inte
 
 The proposed prototype operates beside existing warehouse and accounting software, using approved read-only records to explain stock discrepancies, estimate replenishment requirements and measure inventory economics. The study preserves original Hunter research results, separates historical observations from fictional examples, and defines a 25-question discovery process and a controlled development period.
 
+
+
 SHFXPLL
 Independent proposal • Not commissioned, endorsed or validated by Couri inc. No production software or customer results are claimed.
 
@@ -343,16 +345,20 @@ References and provenance
 Research integrity declaration
 
 No new live transactions, code changes, warehouse testing or customer commitments are claimed. 
+
 The original source archives were not opened or rerun for this paper. 
+
 All physical inventory examples and commercial terms are hypothetical. 
 
 Existing company software and actual internal requirements remain unverified. This independent proposal is not an audited or peer-reviewed study.
 
 this is back end bland technical info 
 
+company anonymized in body as 'Couri' for draft notes; full citation in References
+
 Couristan Inc. was used as a prospective case-study organization. 
 
-The proposed architecture could also be adapted to any large merchandise distributor.
+The proposed architecture could be adapted to any large or small merchandise distributor
 
 No company records or internal systems have been inspected.
 
