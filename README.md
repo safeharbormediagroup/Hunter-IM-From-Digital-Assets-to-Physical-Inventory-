@@ -340,16 +340,25 @@ References and provenance
 
 [3] Couristan. Company Profile. https://www.couristan.com/company/ (accessed November 29, 2026).
 
-[4] Couristan Contract & Hospitality. Locations. https://hospitality.couristan.com/contact/locations/ (accessed November 29, 2026).
-
-[5] Couristan. Couristan Honors 95 Years in Business as Family Ownership (February 16, 2021). https://www.couristan.com/couristan-honors-95-years-in-business-as-family-ownership/ (accessed November 29, 2026).
 Research integrity declaration
-No new live transactions, code changes, warehouse testing or customer commitments are claimed. The original source archives were not opened or rerun for this paper. All physical inventory examples and commercial terms are hypothetical. Existing company software and actual internal requirements remain unverified. This independent proposal is not an audited or peer-reviewed study.
 
-honestly all of this is boring back end info I know 
+No new live transactions, code changes, warehouse testing or customer commitments are claimed. 
+The original source archives were not opened or rerun for this paper. 
+All physical inventory examples and commercial terms are hypothetical. 
 
-thanks 
+Existing company software and actual internal requirements remain unverified. This independent proposal is not an audited or peer-reviewed study.
 
-the front-end gaming and later virtual reality add ons server greater and fun purpose detailed in the private repositories ;; 
+this is back end bland technical info 
+
+Couristan Inc. was used as a prospective case-study organization. 
+
+The proposed architecture could also be adapted to any large merchandise distributor.
+
+No company records or internal systems have been inspected.
+
+the front-end gaming and later virtual reality add ons serves more fun purpose detailed in private repositories ;; 
+
+
+
 
 
