@@ -346,6 +346,10 @@ References and provenance
 Research integrity declaration
 No new live transactions, code changes, warehouse testing or customer commitments are claimed. The original source archives were not opened or rerun for this paper. All physical inventory examples and commercial terms are hypothetical. Existing company software and actual internal requirements remain unverified. This independent proposal is not an audited or peer-reviewed study.
 
-honestly all of this is boring I know 
+honestly all of this is boring back end info I know 
 
 thanks 
+
+the front-end gaming and later virtual reality add ons server greater and fun purpose detailed in the private repositories ;; 
+
+
