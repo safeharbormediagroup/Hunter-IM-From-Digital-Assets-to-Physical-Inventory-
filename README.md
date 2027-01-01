@@ -6,7 +6,10 @@ Company-specific concept study:  couri
 
 
 Abstract
-Hunter began as a study of funded inventory, replenishment, transaction verification and capital conservation. This paper investigates a simpler commercial application: adapting those principles to physical merchandise, where products have stock quantities, acquisition costs, sales prices, storage locations and supplier obligations. Couristan is the prospective case-study organization; no company records or internal systems have been inspected.
+
+Hunter began as a study of funded inventory, replenishment, transaction verification and capital conservation. This paper investigates a simpler commercial application: adapting those principles to physical merchandise, where products have stock quantities, acquisition costs, sales prices, storage locations and supplier obligations. 
+
+Couri inc  is  a prospective case-study organization; no company records or internal systems have been inspected.
 
 The proposed prototype operates beside existing warehouse and accounting software, using approved read-only records to explain stock discrepancies, estimate replenishment requirements and measure inventory economics. The study preserves original Hunter research results, separates historical observations from fictional examples, and defines a 25-question discovery process and a controlled development period.
 
@@ -14,12 +17,17 @@ SHFXPLL
 Independent proposal • Not commissioned, endorsed or validated by Couri inc. No production software or customer results are claimed.
 
 1. The commercial research question
-Can the same observation, inventory accounting and evidence-based control architecture developed for digital assets help a physical merchandise business understand what it owns, what it has sold, what is reserved and what it should replenish?
-Why Couristan is a relevant case
-Couristan’s public company profile describes a business established in 1926 with handmade and machine-made rugs, residential carpets and commercial/hospitality products. Its published locations include a High Point, NC showroom and a Dalton, GA distribution center. A 2021 company announcement describes modern material-handling systems at its Dalton warehouse. [3–5]
 
-This is therefore not a proposal to replace paper records or assume an outdated warehouse. The opportunity is to identify any reporting, reconciliation, replenishment or cross-system exceptions that existing tools do not resolve efficiently. Their actual systems and needs are unknown until discovery.
-What management might want to know
+
+Can the same observation, inventory accounting and evidence-based control architecture developed for digital assets help a physical merchandise business understand what it owns, what it has sold, what is reserved and what it should replenish?
+
+Why Couri inc  is a relevant case
+
+established in 1926 with handmade and machine-made rugs, residential carpets and commercial/hospitality products. Its published locations include a High Point, NC showroom and a Dalton, GA distribution center. 
+
+A 2021 company announcement describes modern material-handling systems at its Dalton warehouse.
+
+
 Operational question / Proposed Hunter IM output
 
 What do we own and where is it?
